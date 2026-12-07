@@ -55,7 +55,7 @@ La contraseña la eliges tú; nunca se guarda en el código ni en el repositorio
 
 En *Authentication → URL Configuration*:
 
-- **Site URL**: la URL del despliegue (por ejemplo `https://tercer-tiempo.vercel.app`).
+- **Site URL**: la URL del despliegue (por ejemplo `https://tercer-tiempo-bar.vercel.app`).
 - **Redirect URLs**: `https://<dominio>/restablecer-contrasena`.
 
 ## Desarrollo local

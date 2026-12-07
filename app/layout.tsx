@@ -41,7 +41,7 @@ const LOGO_IMAGE_URL =
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://tercer-tiempo.vercel.app";
+  "https://tercer-tiempo-bar.vercel.app";
 
 
 // ============================================================
