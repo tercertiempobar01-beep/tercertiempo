@@ -27,6 +27,8 @@ proyecto vacío:
    RLS, políticas, bucket `productos` y Realtime.
 2. `supabase/02_catalogo_productos.sql`: catálogo de productos con el
    inventario en cero.
+3. `supabase/03_permisos.sql`: permisos de los roles de la API, idénticos
+   al original (los proyectos nuevos de Supabase no los conceden solos).
 
 Los archivos `.sql` de la raíz son los scripts históricos de cambios y ya
 están incluidos en `01_esquema.sql`.
