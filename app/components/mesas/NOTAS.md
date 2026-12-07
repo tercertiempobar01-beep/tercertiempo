@@ -1,4 +1,4 @@
-# Módulo Mesas — YO PLAY BEER
+# Módulo Mesas — TERCER TIEMPO
 
 ## 1. Archivos entregados
 

@@ -307,7 +307,7 @@ export default function DetalleVentaModal({ venta, onCerrar }: Props) {
           flex-shrink: 0;
           font: 600 13.5px/1 ui-monospace, "SF Mono", "Roboto Mono", Menlo,
             Consolas, monospace;
-          color: #0f5c2e;
+          color: #8a5a0e;
         }
         .rp-modal-footer {
           flex-shrink: 0;

@@ -25,13 +25,13 @@ export default function ResumenReportes({ resumen, cargando }: Props) {
         <>
           <TarjetaResumen
             icono="💰"
-            acento="#157a3d"
+            acento="#a66a0c"
             titulo="Total vendido"
             valor={formatoCOP(resumen.totalVendido)}
           />
           <TarjetaResumen
             icono="🧾"
-            acento="#0f5c2e"
+            acento="#8a5a0e"
             titulo="Ventas realizadas"
             valor={String(resumen.cantidadVentas)}
           />

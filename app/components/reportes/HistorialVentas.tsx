@@ -276,12 +276,12 @@ export default function HistorialVentas({ ventas, cargando, error }: Props) {
           text-align: right;
           font: 700 13.5px/1 ui-monospace, "SF Mono", "Roboto Mono", Menlo,
             Consolas, monospace;
-          color: #0f5c2e;
+          color: #8a5a0e;
         }
         .rp-ver-detalle {
           border: none;
           background: transparent;
-          color: #157a3d;
+          color: #a66a0c;
           font-size: 13px;
           font-weight: 700;
           cursor: pointer;

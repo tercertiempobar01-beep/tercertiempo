@@ -108,7 +108,7 @@ export default function GraficoVentas({ datos, cargando }: Props) {
           width: 100%;
           min-height: 4px;
           border-radius: 6px 6px 0 0;
-          background: linear-gradient(180deg, #22a35a, #157a3d);
+          background: linear-gradient(180deg, #e0a030, #a66a0c);
           transition: height 0.3s ease;
         }
         .rp-barra-etiqueta {

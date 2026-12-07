@@ -210,7 +210,7 @@ export default function Home() {
             align-items: center;
             justify-content: center;
             gap: 6px;
-            background: radial-gradient(circle at 50% 30%, #14231c 0%, #0b0f0d 70%);
+            background: radial-gradient(circle at 50% 30%, #1f180f 0%, #0b0a08 70%);
             font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             color: #fff;
           }
@@ -222,7 +222,7 @@ export default function Home() {
             content: "";
             position: absolute;
             inset: -40%;
-            background: radial-gradient(circle, rgba(57, 255, 20, 0.35), transparent 70%);
+            background: radial-gradient(circle, rgba(242, 181, 68, 0.35), transparent 70%);
             filter: blur(20px);
             animation: respirar 2.2s ease-in-out infinite;
           }
@@ -231,7 +231,7 @@ export default function Home() {
             height: 64px;
             width: auto;
             object-fit: contain;
-            filter: drop-shadow(0 0 10px rgba(57, 255, 20, 0.45));
+            filter: drop-shadow(0 0 10px rgba(242, 181, 68, 0.45));
           }
           .pantalla-carga__titulo {
             position: relative;
@@ -437,14 +437,14 @@ export default function Home() {
                   titulo="Total vendido (jornada)"
                   valor={formatoCOP(totalVentasDia)}
                   icono="💰"
-                  acento="#39ff14"
+                  acento="#c98314"
                 />
 
                 <Tarjeta
                   titulo="Ventas realizadas (jornada)"
                   valor={cantidadVentasDia.toString()}
                   icono="🧾"
-                  acento="#16c784"
+                  acento="#8a5a0e"
                 />
 
                 <Tarjeta
@@ -470,7 +470,7 @@ export default function Home() {
               </div>
 
               <div className="bienvenida">
-                <h3>Bienvenido a YOLAY BEER 🍺</h3>
+                <h3>Bienvenido a TERCER TIEMPO 🍺</h3>
                 <p>
                   Desde este sistema podrás administrar las ventas, mesas, inventario y
                   reportes del negocio.
@@ -557,7 +557,7 @@ export default function Home() {
       <style jsx>{`
         .app {
           min-height: 100vh;
-          background: #f5f7f6;
+          background: #f7f6f3;
           font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
           color: #0f172a;
         }
@@ -569,9 +569,9 @@ export default function Home() {
           gap: 20px;
           flex-wrap: wrap;
           padding: 18px 30px;
-          background: linear-gradient(135deg, #0b1310, #111d17);
+          background: linear-gradient(135deg, #0d0b08, #17120b);
           color: #fff;
-          border-bottom: 1px solid rgba(57, 255, 20, 0.15);
+          border-bottom: 1px solid rgba(242, 181, 68, 0.15);
         }
 
         .marca {
@@ -584,7 +584,7 @@ export default function Home() {
           height: 42px;
           width: auto;
           object-fit: contain;
-          filter: drop-shadow(0 0 6px rgba(57, 255, 20, 0.35));
+          filter: drop-shadow(0 0 6px rgba(242, 181, 68, 0.35));
         }
 
         .marca__titulo {
@@ -623,8 +623,8 @@ export default function Home() {
           width: 32px;
           height: 32px;
           border-radius: 50%;
-          background: linear-gradient(135deg, #39ff14, #16c784);
-          color: #062012;
+          background: linear-gradient(135deg, #f2b544, #e0a030);
+          color: #1a1206;
           font-weight: 700;
           font-size: 14px;
           flex-shrink: 0;
@@ -670,7 +670,7 @@ export default function Home() {
           width: 230px;
           flex-shrink: 0;
           min-height: calc(100vh - 87px);
-          background: #0d1512;
+          background: #110e0a;
           padding: 20px;
           box-sizing: border-box;
         }
@@ -712,8 +712,8 @@ export default function Home() {
           color: #fff;
         }
         .menu__item--activo {
-          background: rgba(57, 255, 20, 0.12);
-          border-left-color: #39ff14;
+          background: rgba(242, 181, 68, 0.12);
+          border-left-color: #f2b544;
           color: #fff;
           font-weight: 700;
         }
@@ -790,7 +790,7 @@ export default function Home() {
             border-bottom: 3px solid transparent;
           }
           .menu__item--activo {
-            border-bottom-color: #39ff14;
+            border-bottom-color: #f2b544;
           }
         }
       `}</style>
@@ -806,7 +806,7 @@ function Tarjeta({
   titulo,
   valor,
   icono,
-  acento = "#39ff14",
+  acento = "#c98314",
 }: {
   titulo: string;
   valor: string;

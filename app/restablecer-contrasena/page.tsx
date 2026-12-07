@@ -455,13 +455,14 @@ export default function RestablecerContrasenaPage() {
           padding: 24px;
           overflow: hidden;
           font-family: "Inter", "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+          background: radial-gradient(ellipse at 50% 15%, #2b2012 0%, #120e09 55%, #070605 100%);
         }
 
         .escena__overlay {
           position: absolute;
           inset: 0;
           z-index: 0;
-          background: linear-gradient(90deg, rgba(0, 0, 0, 0.85), rgba(0, 15, 5, 0.7), rgba(0, 0, 0, 0.88));
+          background: linear-gradient(90deg, rgba(0, 0, 0, 0.85), rgba(20, 14, 4, 0.7), rgba(0, 0, 0, 0.88));
           -webkit-mask-image: radial-gradient(
             circle 340px at var(--mouse-x, 50%) var(--mouse-y, 40%),
             rgba(0, 0, 0, 0.5) 0%,
@@ -481,8 +482,8 @@ export default function RestablecerContrasenaPage() {
           pointer-events: none;
           background: radial-gradient(
             circle 320px at var(--mouse-x, 50%) var(--mouse-y, 40%),
-            rgba(57, 255, 20, 0.16),
-            rgba(57, 255, 20, 0) 70%
+            rgba(242, 181, 68, 0.16),
+            rgba(242, 181, 68, 0) 70%
           );
           mix-blend-mode: screen;
           filter: blur(6px);
@@ -511,7 +512,7 @@ export default function RestablecerContrasenaPage() {
           max-width: 440px;
           padding: 40px;
           border-radius: 24px;
-          background: rgba(15, 25, 20, 0.72);
+          background: rgba(22, 17, 10, 0.78);
           backdrop-filter: blur(20px);
           -webkit-backdrop-filter: blur(20px);
           border: 1px solid rgba(255, 255, 255, 0.12);
@@ -531,7 +532,7 @@ export default function RestablecerContrasenaPage() {
           position: absolute;
           inset: -30% -10%;
           z-index: 0;
-          background: radial-gradient(circle, rgba(57, 255, 20, 0.32), transparent 70%);
+          background: radial-gradient(circle, rgba(242, 181, 68, 0.32), transparent 70%);
           filter: blur(22px);
           opacity: 0.45;
           animation: respirar 4.5s ease-in-out infinite;
@@ -545,7 +546,7 @@ export default function RestablecerContrasenaPage() {
           width: auto;
           height: auto;
           object-fit: contain;
-          filter: drop-shadow(0 0 5px rgba(57, 255, 20, 0.35)) drop-shadow(0 0 14px rgba(57, 255, 20, 0.22));
+          filter: drop-shadow(0 0 5px rgba(242, 181, 68, 0.35)) drop-shadow(0 0 14px rgba(242, 181, 68, 0.22));
           transition: filter 0.35s ease, transform 0.35s ease;
         }
 
@@ -625,8 +626,8 @@ export default function RestablecerContrasenaPage() {
         }
 
         .campo__control:focus-within {
-          border-color: rgba(57, 255, 20, 0.7);
-          box-shadow: 0 0 0 4px rgba(57, 255, 20, 0.1);
+          border-color: rgba(242, 181, 68, 0.7);
+          box-shadow: 0 0 0 4px rgba(242, 181, 68, 0.1);
           background: rgba(255, 255, 255, 0.08);
         }
 
@@ -671,11 +672,11 @@ export default function RestablecerContrasenaPage() {
         }
 
         .campo__ojo:hover {
-          color: rgba(57, 255, 20, 0.85);
+          color: rgba(242, 181, 68, 0.85);
         }
 
         .campo__ojo:focus-visible {
-          outline: 2px solid rgba(57, 255, 20, 0.7);
+          outline: 2px solid rgba(242, 181, 68, 0.7);
           outline-offset: 2px;
           border-radius: 8px;
         }
@@ -718,18 +719,18 @@ export default function RestablecerContrasenaPage() {
         }
 
         .fortaleza--segura .fortaleza__barra {
-          background: #39ff14;
+          background: #f2b544;
         }
         .fortaleza--segura .fortaleza__texto {
-          color: #39ff14;
+          color: #f2b544;
         }
 
         .recuperar__exito {
           display: flex;
           gap: 12px;
           align-items: flex-start;
-          background: rgba(57, 255, 20, 0.1);
-          border: 1px solid rgba(57, 255, 20, 0.35);
+          background: rgba(242, 181, 68, 0.1);
+          border: 1px solid rgba(242, 181, 68, 0.35);
           border-radius: 12px;
           padding: 16px;
           color: rgba(255, 255, 255, 0.85);
@@ -743,8 +744,8 @@ export default function RestablecerContrasenaPage() {
           width: 24px;
           height: 24px;
           border-radius: 50%;
-          background: #39ff14;
-          color: #062012;
+          background: #f2b544;
+          color: #1a1206;
           font-weight: 700;
           font-size: 13px;
         }
@@ -774,18 +775,18 @@ export default function RestablecerContrasenaPage() {
           height: 52px;
           border: none;
           border-radius: 12px;
-          background: linear-gradient(135deg, #39ff14, #16c784);
-          color: #062012;
+          background: linear-gradient(135deg, #f2b544, #e0a030);
+          color: #1a1206;
           font-weight: 700;
           font-size: 15px;
           cursor: pointer;
-          box-shadow: 0 8px 24px rgba(57, 255, 20, 0.22);
+          box-shadow: 0 8px 24px rgba(242, 181, 68, 0.22);
           transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
         }
 
         .boton:hover:not(:disabled) {
           transform: translateY(-2px);
-          box-shadow: 0 10px 30px rgba(57, 255, 20, 0.35);
+          box-shadow: 0 10px 30px rgba(242, 181, 68, 0.35);
         }
 
         .boton:active:not(:disabled) {
@@ -795,7 +796,7 @@ export default function RestablecerContrasenaPage() {
         .boton:disabled {
           opacity: 0.6;
           cursor: not-allowed;
-          background: #597a68;
+          background: #7d6e58;
           box-shadow: none;
         }
 

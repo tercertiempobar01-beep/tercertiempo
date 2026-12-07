@@ -127,7 +127,7 @@ export default function ProductosMasVendidos({ productos, cargando }: Props) {
           flex-shrink: 0;
           font: 700 14.5px/1 ui-monospace, "SF Mono", "Roboto Mono", Menlo,
             Consolas, monospace;
-          color: #0f5c2e;
+          color: #8a5a0e;
         }
 
         @media (max-width: 480px) {

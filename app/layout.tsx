@@ -32,7 +32,7 @@ const geistMono = Geist_Mono({
 // app/icon.png
 //
 const LOGO_IMAGE_URL =
-  "/logo-tercer-tiempo.png";
+  "/logo-tercer-tiempo-fondo-negro.png";
 
 
 // ============================================================
@@ -215,7 +215,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
 
   themeColor:
-    "#0b0f0d",
+    "#0b0a08",
 
 
   colorScheme:

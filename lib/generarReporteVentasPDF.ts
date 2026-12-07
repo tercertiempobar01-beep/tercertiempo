@@ -18,7 +18,7 @@ const LOGO_URL =
   "/logo-tercer-tiempo.png";
 
 // Paleta TERCER TIEMPO
-const COLOR_VERDE_OSCURO: [number, number, number] = [15, 42, 29]; // #0F2A1D
+const COLOR_VERDE_OSCURO: [number, number, number] = [26, 20, 12]; // #1A140C (negro cálido del logo)
 const COLOR_NEGRO: [number, number, number] = [17, 24, 39]; // #111827
 const COLOR_GRIS_CLARO: [number, number, number] = [243, 244, 246]; // #F3F4F6
 const COLOR_BLANCO: [number, number, number] = [255, 255, 255]; // #FFFFFF

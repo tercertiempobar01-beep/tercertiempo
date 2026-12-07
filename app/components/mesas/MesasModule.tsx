@@ -541,6 +541,10 @@ export default function MesasModule({
           --m-verde-suave: #dcfce7;
           --m-verde-texto: #166534;
           --m-neon: #39ff14;
+          --m-marca: #c98314;
+          --m-marca-oscuro: #1a140c;
+          --m-marca-medio: #3a2c18;
+          --m-marca-brillo: #f2b544;
           --m-naranja: #f59e0b;
           --m-naranja-hover: #d97706;
           --m-naranja-suave: #fef3c7;
@@ -627,8 +631,8 @@ export default function MesasModule({
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          background: linear-gradient(135deg, var(--m-verde-oscuro), var(--m-verde-medio));
-          color: var(--m-neon);
+          background: linear-gradient(135deg, var(--m-marca-oscuro), var(--m-marca-medio));
+          color: var(--m-marca-brillo);
           box-shadow: 0 6px 16px rgba(15, 92, 46, 0.25);
         }
 
@@ -738,7 +742,7 @@ export default function MesasModule({
         }
 
         .mesas-stat--verde-oscuro {
-          --tono: var(--m-verde-oscuro);
+          --tono: var(--m-marca);
           --tono-suave: rgba(15, 92, 46, 0.1);
         }
 
@@ -894,12 +898,12 @@ export default function MesasModule({
 
         .mesas-busqueda__input:focus {
           background: white;
-          border-color: var(--m-verde);
-          box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+          border-color: var(--m-marca);
+          box-shadow: 0 0 0 3px rgba(201, 131, 20, 0.15);
         }
 
         .mesas-busqueda:focus-within .mesas-busqueda__icono {
-          color: var(--m-verde);
+          color: var(--m-marca);
         }
 
 
@@ -1347,7 +1351,7 @@ export default function MesasModule({
         .mesa-accion:focus-visible,
         .mesas-btn-nueva:focus-visible,
         .mesas-filtro-btn:focus-visible {
-          outline: 2px solid var(--m-verde);
+          outline: 2px solid var(--m-marca);
           outline-offset: 2px;
         }
 

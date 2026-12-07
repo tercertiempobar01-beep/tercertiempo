@@ -182,7 +182,7 @@ export default function FiltrosReportes({
           padding: 10px 18px;
           border: none;
           border-radius: 10px;
-          background: #157a3d;
+          background: #a66a0c;
           color: #fff;
           font-size: 13.5px;
           font-weight: 700;

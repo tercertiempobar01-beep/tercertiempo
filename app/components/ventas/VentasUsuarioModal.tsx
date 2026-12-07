@@ -248,8 +248,8 @@ export default function VentasUsuarioModal({ resumen, onCerrar }: Props) {
           --vm-border: #e4e7eb;
           --vm-text: #1f2430;
           --vm-text-muted: #6b7280;
-          --vm-green: #157a3d;
-          --vm-green-deep: #0f5c2e;
+          --vm-green: #a66a0c;
+          --vm-green-deep: #8a5a0e;
           --vm-mono: ui-monospace, "SF Mono", "Roboto Mono", "Cascadia Code", Menlo, Consolas, monospace;
 
           position: fixed;
